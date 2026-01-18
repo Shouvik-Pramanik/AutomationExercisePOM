@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AutomationExercise">
+
+    <test name="Selective Feature Execution">
+        <classes>
+            <class name="testRunner.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
